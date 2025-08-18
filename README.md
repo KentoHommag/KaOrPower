@@ -2,7 +2,7 @@ Translations:
 English |
 [**日本語**](/README.ja.md)
 
-# Polygon Whitelist NFT
+# SinglePaged
 
 This repository is a sample code for UNCHAIN Polygon Whitelist NFT.
 
@@ -32,18 +32,18 @@ Select "Polygon" and click on "Import Project" under `Private Template`.
 
 Set it up as shown below and click on "Confirm Import".
 
-- Github URL: `Your forked Polygon-Whitelist-NFT`
+- Github URL: `Your forked SinglePaged`
 - Choose branch: `main`
 
 ![Confirm Import](/images/README/5.png)
 
 #### 4. Setting up metadata
 
-Configure metadata settings by referring to [here](https://app.unchain.tech/learn/Polygon-Whitelist-NFT/en/3/2/).
+Configure metadata settings by referring to [here](https://app.unchain.tech/learn/SinglePaged/en/3/2/).
 
 #### 5. Deploy the contract
 
-Deploy the contract to Polygon's testnet `Mumbai` with reference to [here](https://app.unchain.tech/learn/Polygon-Whitelist-NFT/en/4/1/).
+Deploy the contract to Polygon's testnet `Mumbai` with reference to [here](https://app.unchain.tech/learn/SinglePaged/en/4/1/).
 
 #### 6. Configure and start the client
 
@@ -80,4 +80,4 @@ yarn contract compile
 yarn client dev
 ```
 
-Configure the port settings and access the application by referring to [here](https://app.unchain.tech/learn/Polygon-Whitelist-NFT/en/4/3/)!
+Configure the port settings and access the application by referring to [here](https://app.unchain.tech/learn/SinglePaged/en/4/3/)!
