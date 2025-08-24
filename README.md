@@ -2,7 +2,7 @@ Translations:
 English |
 [**日本語**](/README.ja.md)
 
-# Understandinge
+# CoTracker
 
 This repository is a sample code for UNCHAIN Polygon Whitelist NFT.
 
